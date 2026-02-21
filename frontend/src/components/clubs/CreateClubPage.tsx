@@ -289,6 +289,7 @@ export const CreateClubPage = ({ id }: { id: string }) => {
                         control={
                             <Checkbox
                                 checked={unlisted}
+                                disabled={true}
                                 onChange={(_, checked) => setUnlisted(checked)}
                             />
                         }
